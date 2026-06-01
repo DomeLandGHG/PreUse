@@ -530,25 +530,35 @@ body {
     justify-content: center;
     font-size: 64px;
     border-bottom: 2px solid var(--card-border);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
-.game-image.poe1 { background: linear-gradient(135deg, #2d1b00, #8b4513); }
-.game-image.poe1::before { content: "⚔️"; }
+.game-image.poe1 {
+    background-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238960/header.jpg');
+}
 
-.game-image.poe2 { background: linear-gradient(135deg, #1a0033, #4a0e4e); }
-.game-image.poe2::before { content: "🗡️"; }
+.game-image.poe2 {
+    background-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/header.jpg');
+}
 
-.game-image.bloons { background: linear-gradient(135deg, #0066cc, #00ccff); }
-.game-image.bloons::before { content: "🎈"; }
+.game-image.bloons {
+    background-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/header.jpg');
+}
 
-.game-image.bloons-franchise { background: linear-gradient(135deg, #ff6600, #ffcc00); }
-.game-image.bloons-franchise::before { content: "🎯"; }
+.game-image.bloons-franchise {
+    background-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/header.jpg');
+    filter: hue-rotate(30deg) brightness(1.1);
+}
 
-.game-image.into-dead { background: linear-gradient(135deg, #1a1a1a, #4a4a4a); }
-.game-image.into-dead::before { content: "🧟"; }
+.game-image.into-dead {
+    background-image: url('https://pikpok.com/wp-content/uploads/2020/05/en_ss_210x280_01.jpg');
+}
 
-.game-image.clusterduck { background: linear-gradient(135deg, #ffeb3b, #ff9800); }
-.game-image.clusterduck::before { content: "🦆"; }
+.game-image.clusterduck {
+    background: linear-gradient(135deg, #ffeb3b, #ff9800);
+}
 
 .game-details {
     padding: 20px;
@@ -631,10 +641,13 @@ body {
     align-items: center;
     justify-content: center;
     font-size: 120px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
-.game-image-large.dredge::before {
-    content: "🎣";
+.game-image-large.dredge {
+    background-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/header.jpg');
 }
 
 .game-info-large h3 {
