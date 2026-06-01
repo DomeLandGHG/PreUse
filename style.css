@@ -536,24 +536,24 @@ body {
 }
 
 .game-image.poe1 {
-    background-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238960/header.jpg');
+    background-image: url('images/poe1.jpg');
 }
 
 .game-image.poe2 {
-    background-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/header.jpg');
+    background-image: url('images/poe2.jpg');
 }
 
 .game-image.bloons {
-    background-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/header.jpg');
+    background-image: url('images/bloons.jpg');
 }
 
 .game-image.bloons-franchise {
-    background-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/header.jpg');
+    background-image: url('images/bloons.jpg');
     filter: hue-rotate(30deg) brightness(1.1);
 }
 
 .game-image.into-dead {
-    background-image: url('https://pikpok.com/wp-content/uploads/2020/05/en_ss_210x280_01.jpg');
+    background-image: url('images/into-dead.jpg');
 }
 
 .game-image.clusterduck {
@@ -647,7 +647,7 @@ body {
 }
 
 .game-image-large.dredge {
-    background-image: url('https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562430/header.jpg');
+    background-image: url('images/dredge.jpg');
 }
 
 .game-info-large h3 {
